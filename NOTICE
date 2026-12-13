@@ -1,0 +1,26 @@
+Səs Kit models
+Copyright 2026 Shahriyar Badalov
+
+This repository distributes, in Releases, model files converted to the
+whisper.cpp (ggml) format and quantized. The files are derived works of the
+following, and are distributed under the Apache License, Version 2.0.
+
+ggml-small-az-q8_0.bin
+  Source: LocalDoc/azerbaijani-whisper-small
+          https://huggingface.co/LocalDoc/azerbaijani-whisper-small
+          revision 88c9efdafe6e60e71be0c8c66840db676a255fe8
+  License of the source: Apache License 2.0
+  Changes: converted from Hugging Face Transformers (safetensors) to ggml
+           and quantized to q8_0. Weights were not retrained or otherwise
+           modified.
+
+  The source model is a fine-tune of OpenAI Whisper small
+  (https://github.com/openai/whisper), Copyright (c) 2022 OpenAI,
+  released under the MIT License.
+
+tools/convert_hf_to_ggml_np.py
+  Adapted from models/convert-h5-to-ggml.py of whisper.cpp
+  (https://github.com/ggml-org/whisper.cpp),
+  Copyright (c) 2023-2026 The ggml authors, MIT License.
+  The mel filter bank it reads comes from openai/whisper
+  (whisper/assets/mel_filters.npz), Copyright (c) 2022 OpenAI, MIT License.
